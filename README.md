@@ -1,1 +1,4 @@
-Wrestling with C/C++ compilers and PATH variables caused instant setup headaches. Java demanded tedious JDK and JAVA_HOME configuration before compiling. Python brought runtime friction with version mismatches and virtual environment paths. HTML loaded fast, but broken file links and missing live previews added unexpected friction.
+# portfolio-building
+# Pranay kamkar form btech in cse
+# deep learning 
+# goal : web development
